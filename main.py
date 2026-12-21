@@ -8,7 +8,7 @@ no input needed.
 import os
 
 # Custody device: the plant skips complaining and reports a settled
-# legal outcome instead. The neighbor's Tuesday watering is the proof
+# legal outcome instead. The neighbor's Tuesday watering is the evidence
 # that custody changed hands, while weekend visits with knocking turn
 # the former owner into a guest in the plant's new life. Splitting the
 # sentence at the semicolon keeps the verdict and the demotion distinct.

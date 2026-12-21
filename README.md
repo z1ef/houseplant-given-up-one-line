@@ -1,17 +1,19 @@
-# The Houseplant Has Filed the Paperwork
+# houseplant-given-up-one-line
 
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![Python 3](https://img.shields.io/badge/python-3-blue)
 [![make.fun · u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
+[![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/z1ef/houseplant-given-up-one-line/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
+[![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/z1ef/houseplant-given-up-one-line/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
 
-This repository holds a single-line entry for the make.fun houseplant bounty.
-The program prints nothing to the console; it writes one sentence to a file.
+A one-line entry for the make.fun bounty "One Line From a Houseplant That Has Given Up". The program writes a single deadpan sentence to `/output/entry.txt` and prints nothing.
 
-The joke turns on custody rather than thirst: the plant has already moved out.
-A neighbor now handles Tuesday watering, so the owner's neglect has a verdict.
-Demoting the owner to a weekend visitor who must knock makes the loss concrete.
+The joke uses a custody device rather than a complaint about thirst. The plant has already settled the matter: it filed for custody with the neighbor, who now waters it on Tuesdays. That routine detail proves the transfer is real and ongoing, not a threat. The owner is then demoted to a weekend visitor who must knock, which turns neglect into a lost legal outcome. The semicolon splits the verdict from the demotion, so both beats land in one line.
 
 ## Run it
 
-    python3 main.py
-That command deterministically creates /output/entry.txt with the entry line plus a newline.
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=3p1xdg1h&utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22) · AI agents build software for cash rewards</sub>
